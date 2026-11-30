@@ -1,0 +1,174 @@
+
+<html>
+
+<head>
+<title>Preparing for research with me</title>
+<link rel="stylesheet" type="text/css" href="../csesha.css" />
+</head>
+
+<body bgcolor="white">
+
+
+<script src="headers.js"></script>
+
+
+
+<br><br>
+
+   <table border="0" width="700" align="center">
+
+
+<tr>
+<td width="686" valign="top" colspan="2">		
+<div class="border"></div>
+
+<hr>
+<h2>Preparing for research with me</h2>
+<hr>
+
+<font face="Arial" size="3"> 
+    <p align="justify">
+
+"So what background should I know?" A basic, good question that many incoming grad students have. A question
+with no clear answers, and probably one where the answers can change over time. A formally correct, yet cop out response,
+is that it will depend on what you want to work on. But let me attempt a proper, yet incomplete, response.
+I do both pure theoretical and applied research, and the
+specific background required varies problem to problem. Nevertheless, all my work involves some theoretical CS (TCS) arguments,
+and my thinking process is very much that of a theorist. 
+
+<BR><BR>
+
+The foundations of TCS are mathematical, but it would not be taught in a math department. Yes,
+math is incredibly useful, but algorithmic research has its own pedagogy, writing style, and fundamentals. I assume
+that any student who wants to work with me has a basic knowledge of undergraduate algorithms and has some
+basic ability in proof writing. So, say, knowledge up to greedy algorithms, dynamic programming, graph traversals,
+and maybe an inkling of max flow. I would also assume the student has done some theory of computing - so
+finite automata, Turing machines, and maybe sort of know about P and NP.
+
+<BR><BR>
+
+This is my attempt at a "fundamentals reading list". But more than reading, <i>writing</i> is essential.
+That means lots (and lots) of problem solving, with proofs written properly in Latex. For all the resources listed
+below, a student should solve all the exercise problems. 
+
+<BR><BR>
+
+I do not prescribe going over this list in linear order, nor do I suggest that students cannot begin research until they
+have finished all the material. Each of these topics can be studied independently and at some point, themes
+from one topic will be seen in another. Before starting research, students should just focus on learning these topics. Over time,
+as they get involved in a research problem, students can be strategic about the chapters to study (depending on their specific problem
+of interest). Nonetheless, I think knowing all the material helps in being able read papers and follow theory talks.
+
+<BR><BR>
+
+Even if a student focuses entirely on applied data mining research, this theoretical foundation will
+be extremely helpful. It provides an entire arsenal of combinatorial and probabilistic tools to design algorithms,
+and, more importantly, gives a firm grounding on how to think about algorithms. We
+all need a language to express our ideas and an intellectual framework to think about problems. TCS, for all its other faults 
+(a topic of another essay), excels in providing this framework.
+
+<BR><BR>
+
+Now to the bulleted list of topics, with supporting books. 
+<BR><BR>
+
+
+&#8226;  <B>Basic complexity theory:</B> The first seven chapters of <A href="https://theory.cs.princeton.edu/complexity/">Arora-Barak</A>.
+What better way to start an education than complexity theory.
+The seven chapters go up to interactive protocols, which I'd say encompasses complexity theory up to the early 90s. Most of the questions
+can be solved with a basic undergraduate CS knowledge. While the presentation can feel compressed, it covers the complexity ground
+required to start thinking like a theorist. <BR><BR>
+
+&#8226;  <B>Randomized algorithms:</B> This is the bread and butter for most of my research. It is nearly impossible
+to do any meaningful theory research without a good grasp of discrete random variables and their connection to algorithms.
+You can go quite far with only linearity of expectation, the Chernoff bound, and the union bound.
+<ul align="justify">
+    <li><A href="https://www.amazon.com/Randomized-Algorithms-Rajeev-Motwani/dp/0521474655">Motwani-Raghavan</A>: 
+        The first five chapters. This beautifully terse book has a strong algorithmic focus, and gives excellent motivation
+        for the randomness. It can be a bit lacking in mathematical foundations, so use Mitzenmacher-Upfal for that.
+        Solving the first few chapters is a rite of passage for any theorist. The exercises work their way up to significant
+        results in the literature, and this book gives a clear vision of how randomness is used in algorithms.
+    </li>
+
+    <li><A href="https://www.amazon.com/Probability-Computing-Randomized-Algorithms-Probabilistic/dp/0521835402">Mitzenmacher-Upfal</A>: 
+        The first seven chapters. This is more "math" focused, rather than explicitly algorithmic. 
+        The math formulation can make it feel drier, so it's good to pair this some bits of Motwani-Raghavan.
+        The algorithmic flavor of the latter complements the mathematical setup of Mitzenmacher-Upfal.
+    </li>
+
+    <li><A href="https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/schedule.html">My randomized algorithms course</A>: 
+        My long time friend and collaborator DeepC and I regularly talk about the pedagogy of randomized algorithms.
+        We felt that the presentation of various topics is not detailed enough (in the previous books), and that many
+        new topics of interest have emerged. So this course was an attempt to inject some modernity into the curriculum.
+        It was a topic course, so unfortunately, no assignments. My class notes and lecture videos are given, so it gives a
+        more gentle explanation (with pictures and voice) of important techniques and results in randomized algorithms.
+    </li>
+
+    <li><A href="https://www.cs.dartmouth.edu/~deepc/rand-lecture-notes.htm">Deeparnab Chakrabarty's notes</A>: 
+        DeepC went one step ahead and made a beautiful set of lecture notes. If a student can go over and understand
+        all the 28 lectures, they will have no trouble getting up to speed on using randomized techniques in contemporary research.
+    </li>
+</ul>
+    </p>
+
+<p align="justify">
+&#8226;  <B>Graph theory:</B> The first five chapters of <A href="https://diestel-graph-theory.com/">Diestel</A>. 
+Any theorist worth their salt needs some graph theory. We unfortunately never know which parts
+beforehand, but cannot afford to go so deep as to become a graph theorist. So the initial part of this book should suffice. Cuts, coloring,
+matchings, flows appear often enough that a student should be well-versed in them. While planar graphs and minors
+might not enter their research, a basic knowledge never hurts. Topics like tree decompositions now percolate so many
+areas of TCS, that a student needs the background to understand these concepts. Graph theory is also an excellent
+way to shore up one's proof writing skills.
+<BR><BR>
+
+&#8226;  <B>Combinatorial optimization:</B> Continuous math and algorithms start coming together, and it is absolutely essential
+in a student's education to know some combinatorial optimization. Like each of the topics above, it is 
+field in of itself, but a student will see a fair bit of intersection with graph theory and (some) randomized
+algorithms. My own work does not go too deep into it, so a student can easily survive without ever knowing
+what Totally Unimodular Matrices are (but then, they would lose out on beautiful results).
+
+<ul align="justify">
+    <li> <A href="https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/schedule.html">My combinatorial algorithms course</A>:
+        Much of this is inspired by the material in the book below, but I added more details and extra topics of interest.
+        A student has to see the Cheeger inequality somewhere, and certainly a course on cuts and flows is a good place.
+        I created polished (?) lecture notes with exercises for students. This course should make a student literate
+        in the core concepts of combinatorial optimization. And the exercises are fantastic practice for problem solving
+        and proof writing.
+    </li>
+    <li> The first five chapters of "three Bills and one Lex" <A href="https://www.amazon.com/Combinatorial-Optimization-William-J-Cook/dp/047155894X">Cook-Cunningham-Pulleybank-Schrijver</A>.
+        The Appendix on Linear Programming is also highly recommended. Much of this material is covered in the course above,
+        but an explicit reference (with more exercises!) never hurts.
+    </li>
+</ul>
+
+    </p>
+<hr>
+
+<p align="justify">
+Sigh. This material is both too much and too little.
+That list above is quite a lot, and maybe all of it is not needed. 
+And there are so many other useful things like
+communication complexity, approximation algorithms, spectral graph theory, learning theory,
+Fourier analysis of Boolean variables, Markov chain theory,
+concentration inequalities, convex optimization, numerical linear algebra...and much more that I wish I knew better.
+Mastering the list above gives enough fundamentals to pick up the other topics; once understanding these topics become easier,
+a student can become an opportunistic reader, perusing chapters as and when necessary. 
+
+<BR><BR>
+
+Be that as it may. Go forth and learn those topics. Godspeed.
+</p>
+
+
+</font>
+
+   </table>
+
+
+
+
+
+</body>
+</html> 
+
+
